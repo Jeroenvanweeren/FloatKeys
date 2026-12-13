@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FloatKeys</string>
+    <string name="service_desc">Shows a floating key bar on top of all apps and types Space, Tab, Esc, Enter and other configured keys into the focused text field.</string>
+</resources>
