@@ -28,6 +28,10 @@ class MainActivity : Activity() {
             text = "Open accessibility settings"
             setOnClickListener { startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
         })
+        col.addView(Button(this).apply {
+            text = "Pen test"
+            setOnClickListener { startActivity(Intent(this@MainActivity, PenTestActivity::class.java)) }
+        })
 
         col.addView(TextView(this).apply {
             text = "\nKeys (comma-separated). Names: SPACE, TAB, ESC, ENTER, BKSP, DEL, UP, DOWN, LEFT, RIGHT, HOME, END, PGUP, PGDN, F1–F12. Anything else (e.g. @, ~, :) is typed as text."
